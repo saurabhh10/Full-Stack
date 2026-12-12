@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RICR Student Interaction Panel</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>RICR Student Interaction Panel</h1>
+
+        <p>Welcome to RICR Click the buttons below</p>
+
+       
+        <button onclick="showWelcome()">
+            Show Welcome Message
+        </button>
+
+        <button onclick="showReminder()">
+            Show Course Reminder
+        </button>
+
+    </div>
+
+
+    <h1 class="QUES2">QUESTION NO 2</h1>
+   
+
+     <div class="container">
+
+        <h1>Explore RICR Courses</h1>
+
+        <p>Move your mouse over the courses to explore them.</p>
+
+        <!-- onmouseover and onmouseout events -->
+        <div class="course"
+             onmouseover="changeText(this)"
+             onmouseout="restoreText(this)">
+            Java Programming
+        </div>
+
+        <div class="course">
+            Web Development
+        </div>
+
+        <!-- ondblclick event -->
+        <div class="course"
+             ondblclick="showMessage()">
+            Data Structures & Algorithms
+            <p>Double-click this course!</p>
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

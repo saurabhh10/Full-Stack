@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RICR Course Portal</title>
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container mt-4">
+
+        <h1>RICR Course Portal</h1>
+        <h3>Student Keyboard Activity</h3>
+
+        <p>Enter text and press or release any keyboard key.</p>
+
+        <input type="text" id="keyboard"
+        class="form-control"
+        placeholder="Press any key">
+
+        <br>
+
+        <p id="message">Press a key to begin.</p>
+
+        <p id="pressMessage">Waiting for a key press...</p>
+
+        <p id="releaseMessage">Waiting for a key release...</p>
+
+        <h4>About Keyboard Events</h4>
+
+        <p><b>keydown:</b> Occurs when a keyboard key is pressed.</p>
+
+        <p><b>keyup:</b> Occurs when a keyboard key is released.</p>
+
+        <p>
+            Keyboard events allow JavaScript to respond to
+            user keyboard interactions.
+        </p>
+
+        <p>
+            <b>Note:</b> keypress is an older, deprecated keyboard
+            event. We should generally use keydown and keyup.
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
