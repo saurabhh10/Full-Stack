@@ -55,10 +55,12 @@ const Products = () => {
            className="w-full h-40 object-contain"
            />
 
-           ${item.price}  
-            <button className="bg-red-500 text-white font-bold px-4 py-2 rounded-lg mt-2 text-center ">
-             + Add To Cart
-            </button>
+               ${item.price}  
+               <button className="bg-red-500 text-white font-bold px-4 py-2 rounded-lg mt-2 text-center ">
+                                  + Add To Cart
+               </button>
+            
+    
            
             </div>
           ))}
