@@ -103,6 +103,48 @@ else{
 
 ///ELSE IS 
 
+let marks =69;
+
+if(marks>80){
+    console.log("GOOD");
+}
+ else if(marks>60) {
+        console.log("pASS");
+}
+
+else{
+        console.log("FAIL");
+}
 
 
 
+///TERNARY OPERATOR
+
+let agePass=20;
+
+let result=agePass >=20? "U can enter":"U can't";
+console.log(result);
+
+agePass>19? console.log("U can enter"):console.log("U can't");
+
+
+
+//PRACTICE
+
+// alert("hello!")
+
+// let NName=prompt("HELLO")
+
+// console.log(NName);
+
+let promNUM=prompt("enter a number")
+if(promNUM%5==0){
+    console.log(promNUM,"it is multiple of 5");
+}
+else{ 
+    console.log(promNUM,"it is not  multiple of 5");
+
+}
+
+
+//Q2
