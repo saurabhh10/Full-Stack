@@ -167,6 +167,15 @@ do
                 console.log(aa.charAt(0))
 
 
+/// PRACTICE question
+
+     let NAMEUSER = prompt("ENTER YOUR FULL NAME");
+     let NAMEUSERV = `"@ ${NAMEUSER} ${NAMEUSER.length}`;
+
+
+     console.log(NAMEUSERV.replaceAll(" ",""));
+
+
 
 
 
