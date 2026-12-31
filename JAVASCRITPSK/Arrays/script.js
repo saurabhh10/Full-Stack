@@ -87,6 +87,12 @@ console.log("AVRAGE MARKS =",total/(STUMARKS.length));
     console.log(frute.splice(1,4));
 
 
+    //ADD
+    //DELETE
+    //REplace
+
+    /// SPlice
+
 
 
 
